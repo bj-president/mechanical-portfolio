@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="dashTitle dashDesc">
+  <title id="dashTitle">Engineering review dashboard</title>
+  <desc id="dashDesc">Dashboard cards showing design review cycle, model-test correlation, and frame weight outcomes.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F3A"/>
+      <stop offset="1" stop-color="#16365F"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B1F3A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" rx="24" fill="#F4F7FB"/>
+  <rect x="24" y="24" width="912" height="64" rx="16" fill="url(#navy)"/>
+  <text x="48" y="64" fill="#E8F0FB" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Design, analysis, and test review</text>
+  <text x="700" y="64" fill="#93C5FD" font-family="Segoe UI, Arial, sans-serif" font-size="14">Houston energy and aerospace work</text>
+
+  <g filter="url(#soft)">
+    <rect x="24" y="112" width="216" height="128" rx="16" fill="#FFFFFF"/>
+    <rect x="264" y="112" width="216" height="128" rx="16" fill="#FFFFFF"/>
+    <rect x="504" y="112" width="216" height="128" rx="16" fill="#FFFFFF"/>
+    <rect x="744" y="112" width="192" height="128" rx="16" fill="#FFFFFF"/>
+  </g>
+  <text x="44" y="146" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13">Review cycle</text>
+  <text x="44" y="190" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">12 to 9</text>
+  <text x="44" y="216" fill="#2563EB" font-family="Segoe UI, Arial, sans-serif" font-size="13">working days</text>
+
+  <text x="284" y="146" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13">Frequency gap</text>
+  <text x="284" y="190" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">16% to 4%</text>
+  <text x="284" y="216" fill="#2563EB" font-family="Segoe UI, Arial, sans-serif" font-size="13">model versus test</text>
+
+  <text x="524" y="146" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13">Frame weight</text>
+  <text x="524" y="190" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">-12%</text>
+  <text x="524" y="216" fill="#2563EB" font-family="Segoe UI, Arial, sans-serif" font-size="13">verified in load test</text>
+
+  <text x="764" y="146" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13">Team led</text>
+  <text x="764" y="190" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">6</text>
+  <text x="764" y="216" fill="#2563EB" font-family="Segoe UI, Arial, sans-serif" font-size="13">mechanical engineers</text>
+
+  <g filter="url(#soft)">
+    <rect x="24" y="260" width="560" height="256" rx="16" fill="#FFFFFF"/>
+    <rect x="604" y="260" width="332" height="256" rx="16" fill="#FFFFFF"/>
+  </g>
+  <text x="48" y="296" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Outcome comparison</text>
+  <text x="48" y="318" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12">Baseline index 100 compared with reported after-state</text>
+
+  <rect x="72" y="392" width="48" height="92" rx="6" fill="#93C5FD"/>
+  <rect x="128" y="404" width="48" height="80" rx="6" fill="#1D4ED8"/>
+  <text x="84" y="500" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Weight</text>
+
+  <rect x="220" y="404" width="48" height="80" rx="6" fill="#93C5FD"/>
+  <rect x="276" y="464" width="48" height="20" rx="6" fill="#1D4ED8"/>
+  <text x="228" y="500" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Gap</text>
+
+  <rect x="368" y="404" width="48" height="80" rx="6" fill="#93C5FD"/>
+  <rect x="424" y="424" width="48" height="60" rx="6" fill="#1D4ED8"/>
+  <text x="376" y="500" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Review</text>
+
+  <rect x="500" y="392" width="48" height="92" rx="6" fill="#93C5FD"/>
+  <rect x="556" y="430" width="48" height="54" rx="6" fill="#1D4ED8"/>
+  <text x="508" y="500" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="11">Inspect</text>
+
+  <text x="628" y="296" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Review checklist</text>
+  <circle cx="644" cy="336" r="8" fill="#DBEAFE"/>
+  <circle cx="644" cy="336" r="4" fill="#2563EB"/>
+  <text x="662" y="341" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="13">Loads and supports stated</text>
+  <circle cx="644" cy="372" r="8" fill="#DBEAFE"/>
+  <circle cx="644" cy="372" r="4" fill="#2563EB"/>
+  <text x="662" y="377" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="13">Units consistent through calc</text>
+  <circle cx="644" cy="408" r="8" fill="#DBEAFE"/>
+  <circle cx="644" cy="408" r="4" fill="#2563EB"/>
+  <text x="662" y="413" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="13">Joints and load path checked</text>
+  <circle cx="644" cy="444" r="8" fill="#DBEAFE"/>
+  <circle cx="644" cy="444" r="4" fill="#2563EB"/>
+  <text x="662" y="449" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="13">Fixture included in model</text>
+  <circle cx="644" cy="480" r="8" fill="#DBEAFE"/>
+  <circle cx="644" cy="480" r="4" fill="#2563EB"/>
+  <text x="662" y="485" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="13">Finding written for release</text>
+</svg>

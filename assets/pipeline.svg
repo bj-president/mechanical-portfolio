@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="pipeTitle pipeDesc">
+  <title id="pipeTitle">Design through test workflow</title>
+  <desc id="pipeDesc">A five-step mechanical engineering workflow from design, analysis, manufacturing, test, and written review.</desc>
+  <rect width="960" height="280" rx="24" fill="#F4F7FB"/>
+  <text x="32" y="42" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Concept through production and review</text>
+  <text x="32" y="66" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13">The same sequence used for hardware design, shop follow-up, and technical evaluation.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="28" y="96" width="156" height="132" rx="16" fill="#FFFFFF" stroke="#D6E2F0"/>
+    <circle cx="106" cy="136" r="18" fill="#DBEAFE"/>
+    <text x="106" y="141" text-anchor="middle" fill="#1D4ED8" font-size="14" font-weight="700">1</text>
+    <text x="106" y="174" text-anchor="middle" fill="#0B1F3A" font-size="14" font-weight="700">Design</text>
+    <text x="106" y="196" text-anchor="middle" fill="#64748B" font-size="11">CAD, GD&amp;T, DFM</text>
+
+    <path d="M192 162h16" stroke="#93C5FD" stroke-width="3"/>
+    <polygon points="208,156 218,162 208,168" fill="#2563EB"/>
+
+    <rect x="226" y="96" width="156" height="132" rx="16" fill="#FFFFFF" stroke="#D6E2F0"/>
+    <circle cx="304" cy="136" r="18" fill="#DBEAFE"/>
+    <text x="304" y="141" text-anchor="middle" fill="#1D4ED8" font-size="14" font-weight="700">2</text>
+    <text x="304" y="174" text-anchor="middle" fill="#0B1F3A" font-size="14" font-weight="700">Analyze</text>
+    <text x="304" y="196" text-anchor="middle" fill="#64748B" font-size="11">FEA and hand checks</text>
+
+    <path d="M390 162h16" stroke="#93C5FD" stroke-width="3"/>
+    <polygon points="406,156 416,162 406,168" fill="#2563EB"/>
+
+    <rect x="424" y="96" width="156" height="132" rx="16" fill="#FFFFFF" stroke="#D6E2F0"/>
+    <circle cx="502" cy="136" r="18" fill="#DBEAFE"/>
+    <text x="502" y="141" text-anchor="middle" fill="#1D4ED8" font-size="14" font-weight="700">3</text>
+    <text x="502" y="174" text-anchor="middle" fill="#0B1F3A" font-size="14" font-weight="700">Make</text>
+    <text x="502" y="196" text-anchor="middle" fill="#64748B" font-size="11">Machining and assembly</text>
+
+    <path d="M588 162h16" stroke="#93C5FD" stroke-width="3"/>
+    <polygon points="604,156 614,162 604,168" fill="#2563EB"/>
+
+    <rect x="622" y="96" width="156" height="132" rx="16" fill="#FFFFFF" stroke="#D6E2F0"/>
+    <circle cx="700" cy="136" r="18" fill="#DBEAFE"/>
+    <text x="700" y="141" text-anchor="middle" fill="#1D4ED8" font-size="14" font-weight="700">4</text>
+    <text x="700" y="174" text-anchor="middle" fill="#0B1F3A" font-size="14" font-weight="700">Test</text>
+    <text x="700" y="196" text-anchor="middle" fill="#64748B" font-size="11">Loads, strain, vibration</text>
+
+    <path d="M786 162h16" stroke="#93C5FD" stroke-width="3"/>
+    <polygon points="802,156 812,162 802,168" fill="#2563EB"/>
+
+    <rect x="820" y="96" width="112" height="132" rx="16" fill="#0B1F3A"/>
+    <text x="876" y="141" text-anchor="middle" fill="#93C5FD" font-size="14" font-weight="700">5</text>
+    <text x="876" y="174" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Review</text>
+    <text x="876" y="196" text-anchor="middle" fill="#BFDBFE" font-size="11">Write findings</text>
+  </g>
+</svg>

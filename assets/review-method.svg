@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="revTitle revDesc">
+  <title id="revTitle">Technical review method</title>
+  <desc id="revDesc">Four-step method for writing engineering problems, scoring answers, checking feasibility, and explaining errors.</desc>
+  <rect width="720" height="360" rx="20" fill="#0B1F3A"/>
+  <text x="28" y="42" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">How a technical review is structured</text>
+  <text x="28" y="66" fill="#93C5FD" font-family="Segoe UI, Arial, sans-serif" font-size="13">Used for calculation packages, test correlation, and AI-generated engineering answers.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="28" y="92" width="320" height="108" rx="14" fill="#16365F"/>
+    <text x="48" y="122" fill="#93C5FD" font-size="12" font-weight="700">01  PROBLEM SETUP</text>
+    <text x="48" y="150" fill="#FFFFFF" font-size="14">Drawings, materials, loads, and</text>
+    <text x="48" y="172" fill="#FFFFFF" font-size="14">the expected engineering decision.</text>
+
+    <rect x="372" y="92" width="320" height="108" rx="14" fill="#16365F"/>
+    <text x="392" y="122" fill="#93C5FD" font-size="12" font-weight="700">02  REFERENCE PATH</text>
+    <text x="392" y="150" fill="#FFFFFF" font-size="14">Independent calculation, model</text>
+    <text x="392" y="172" fill="#FFFFFF" font-size="14">assumptions, and scoring criteria.</text>
+
+    <rect x="28" y="216" width="320" height="108" rx="14" fill="#16365F"/>
+    <text x="48" y="246" fill="#93C5FD" font-size="12" font-weight="700">03  ACCURACY CHECK</text>
+    <text x="48" y="274" fill="#FFFFFF" font-size="14">Units, missing loads, supports,</text>
+    <text x="48" y="296" fill="#FFFFFF" font-size="14">joints, and manufacturing limits.</text>
+
+    <rect x="372" y="216" width="320" height="108" rx="14" fill="#16365F"/>
+    <text x="392" y="246" fill="#93C5FD" font-size="12" font-weight="700">04  WRITTEN FINDING</text>
+    <text x="392" y="274" fill="#FFFFFF" font-size="14">State the error, the corrected</text>
+    <text x="392" y="296" fill="#FFFFFF" font-size="14">conclusion, and why it matters.</text>
+  </g>
+</svg>

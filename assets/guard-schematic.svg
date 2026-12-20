@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="guardTitle guardDesc">
+  <title id="guardTitle">Split coupling guard concept</title>
+  <desc id="guardDesc">Conceptual split guard that allows coupling inspection without removing adjacent piping.</desc>
+  <rect width="640" height="360" rx="18" fill="#F4F7FB"/>
+  <text x="24" y="34" fill="#1D4ED8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">PROCESS EQUIPMENT  /  SPLIT GUARD</text>
+  <rect x="70" y="168" width="160" height="36" rx="8" fill="#0B1F3A"/>
+  <rect x="410" y="168" width="160" height="36" rx="8" fill="#0B1F3A"/>
+  <circle cx="320" cy="186" r="46" fill="none" stroke="#1D4ED8" stroke-width="10"/>
+  <circle cx="320" cy="186" r="18" fill="#93C5FD"/>
+  <path d="M250 120 h140 a20 20 0 0 1 20 20 v20" fill="none" stroke="#2563EB" stroke-width="8"/>
+  <path d="M250 252 h140 a20 20 0 0 0 20 -20 v-20" fill="none" stroke="#2563EB" stroke-width="8"/>
+  <rect x="118" y="92" width="70" height="18" rx="4" fill="#93C5FD"/>
+  <rect x="452" y="92" width="70" height="18" rx="4" fill="#93C5FD"/>
+  <text x="24" y="334" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12">Concept illustration. Adjacent piping remains in place during inspection.</text>
+</svg>

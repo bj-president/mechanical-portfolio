@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="liftTitle liftDesc">
+  <title id="liftTitle">Lifting fixture proof-test concept</title>
+  <desc id="liftDesc">Simplified lifting arrangement with load cells at pick points. Sling count is illustrative.</desc>
+  <rect width="640" height="360" rx="18" fill="#F4F7FB"/>
+  <text x="24" y="34" fill="#1D4ED8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">OFFSHORE  /  PROOF TEST REACTIONS</text>
+  <circle cx="320" cy="70" r="10" fill="#0B1F3A"/>
+  <path d="M320 80 L180 170" stroke="#2563EB" stroke-width="5"/>
+  <path d="M320 80 L320 170" stroke="#1D4ED8" stroke-width="5"/>
+  <path d="M320 80 L460 170" stroke="#93C5FD" stroke-width="5"/>
+  <rect x="160" y="170" width="40" height="28" rx="4" fill="#0B1F3A"/>
+  <rect x="300" y="170" width="40" height="28" rx="4" fill="#0B1F3A"/>
+  <rect x="440" y="170" width="40" height="28" rx="4" fill="#0B1F3A"/>
+  <rect x="140" y="210" width="360" height="36" rx="8" fill="#1D4ED8"/>
+  <rect x="180" y="246" width="280" height="50" rx="8" fill="#0B1F3A"/>
+  <text x="168" y="164" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="11">Load cell</text>
+  <text x="292" y="164" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="11">Load cell</text>
+  <text x="432" y="164" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="11">Load cell</text>
+  <text x="24" y="334" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12">Simplified view. Compare reaction at each pick point, not total load alone.</text>
+</svg>

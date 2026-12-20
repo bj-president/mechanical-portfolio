@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="frameTitle frameDesc">
+  <title id="frameTitle">Subsea frame bracing concept</title>
+  <desc id="frameDesc">Conceptual schematic of a braced equipment frame. No project dimensions are shown.</desc>
+  <rect width="640" height="360" rx="18" fill="#F4F7FB"/>
+  <text x="24" y="34" fill="#1D4ED8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">SUBSEA FRAME  /  BRACING CONCEPT</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 250 L210 90 L330 250 Z" stroke="#0B1F3A" stroke-width="8"/>
+    <path d="M210 90 L450 90 L330 250" stroke="#0B1F3A" stroke-width="8"/>
+    <path d="M450 90 L570 250 L330 250" stroke="#0B1F3A" stroke-width="8"/>
+    <path d="M210 90 L330 250 L450 90" stroke="#2563EB" stroke-width="6"/>
+    <path d="M90 250 L570 250" stroke="#0B1F3A" stroke-width="10"/>
+    <path d="M150 170 L270 170" stroke="#93C5FD" stroke-width="5"/>
+    <path d="M390 170 L510 170" stroke="#93C5FD" stroke-width="5"/>
+  </g>
+  <circle cx="210" cy="90" r="7" fill="#1D4ED8"/>
+  <circle cx="450" cy="90" r="7" fill="#1D4ED8"/>
+  <circle cx="330" cy="250" r="7" fill="#1D4ED8"/>
+  <text x="24" y="334" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12">Concept illustration. No project dimensions shown.</text>
+</svg>

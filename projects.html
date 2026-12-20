@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Bolaji Ajimotokan</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" alt="">
+        <span>Bolaji Ajimotokan<small>Principal Mechanical Engineer</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-hero">
+      <div class="eyebrow">Selected work</div>
+      <h1>Projects</h1>
+      <p>Hands-on project summaries from mechanical design, manufacturing, and field work, plus aerospace vibration testing and qualification hardware. Illustrations are conceptual and do not show project dimensions.</p>
+    </section>
+
+    <section class="section">
+      <div class="practice-grid">
+        <article class="practice-card">
+          <div class="label">Mechanical engineering</div>
+          <h3>Structures, lifting, machining, and field repair</h3>
+          <p>Subsea frame redesign and full-scale load test, lifting-fixture proof test, pump-guard redesign, and vibration-related skid repair with the fabrication shop.</p>
+        </article>
+        <article class="practice-card">
+          <div class="label">Aerospace engineering</div>
+          <h3>Test fixtures, sensors, and model–test correlation</h3>
+          <p>Vibration testing of aerospace hardware, including fixture flexibility, sensor comparison, and separation of test-setup behavior from hardware behavior.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <article class="card">
+        <h2>Reported outcomes</h2>
+        <p class="muted">Each metric is scaled to its own baseline. Lower is better.</p>
+        <div class="legend" aria-hidden="true">
+          <span><i class="swatch before"></i>Before</span>
+          <span><i class="swatch after"></i>After</span>
+        </div>
+        <div class="metric-block">
+          <h4>Frame weight <span>normalized index</span></h4>
+          <div class="bar-row"><span>Before</span><div class="track" role="img" aria-label="Before: 100"><div class="fill before" style="width:100%"></div></div><strong>100</strong></div>
+          <div class="bar-row"><span>After</span><div class="track" role="img" aria-label="After: 88"><div class="fill after" style="width:88%"></div></div><strong>88</strong></div>
+        </div>
+        <div class="metric-block">
+          <h4>Frequency gap <span>percent</span></h4>
+          <div class="bar-row"><span>Before</span><div class="track" role="img" aria-label="Before: 16 percent"><div class="fill before" style="width:100%"></div></div><strong>16%</strong></div>
+          <div class="bar-row"><span>After</span><div class="track" role="img" aria-label="After: 4 percent"><div class="fill after" style="width:25%"></div></div><strong>4%</strong></div>
+        </div>
+        <div class="metric-block">
+          <h4>Review cycle <span>working days</span></h4>
+          <div class="bar-row"><span>Before</span><div class="track" role="img" aria-label="Before: 12 working days"><div class="fill before" style="width:100%"></div></div><strong>12</strong></div>
+          <div class="bar-row"><span>After</span><div class="track" role="img" aria-label="After: 9 working days"><div class="fill after" style="width:75%"></div></div><strong>9</strong></div>
+        </div>
+        <div class="metric-block">
+          <h4>Inspection time <span>minutes</span></h4>
+          <div class="bar-row"><span>Before</span><div class="track" role="img" aria-label="Before: 90 minutes"><div class="fill before" style="width:100%"></div></div><strong>90</strong></div>
+          <div class="bar-row"><span>After</span><div class="track" role="img" aria-label="After: 35 minutes"><div class="fill after" style="width:39%"></div></div><strong>35</strong></div>
+        </div>
+        <p class="muted">Machining time on a bearing-housing family also fell 15% after bore and setup changes.</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="project-card">
+        <img src="assets/frame-schematic.svg" alt="Conceptual schematic of a braced subsea frame">
+        <div class="project-body">
+          <div class="eyebrow">Offshore structural design</div>
+          <h2>Subsea Frame Weight Reduction and Load Verification</h2>
+          <div class="project-grid">
+            <div class="project-block">
+              <div class="block-label">Business problem</div>
+              <p>A subsea equipment frame needed to carry transport, lifting, and operating loads without unnecessary plate weight. A lighter structure still had to pass a full-scale load test before the design could be treated as verified.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Approach</div>
+              <p>Evaluated the governing load cases in ANSYS Mechanical. Relocated cross braces and trimmed plate thickness in low-stress areas. Checked critical joints and load paths with independent calculations before release, then verified the redesign in a full-scale load test.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Tools used</div>
+              <p>ANSYS Mechanical, independent hand calculations, full-scale load test, design review package.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Outcome</div>
+              <p>Frame weight fell 12%. The redesigned load path was confirmed in the full-scale test rather than by analysis alone.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Structural engineering</span>
+            <span class="tag">FEA</span>
+            <span class="tag">Load paths</span>
+            <span class="tag">Test and validation</span>
+            <span class="tag">Design release</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="project-card">
+        <img src="assets/lift-schematic.svg" alt="Simplified lifting fixture proof-test arrangement with load cells">
+        <div class="project-body">
+          <div class="eyebrow">Offshore proof testing</div>
+          <h2>Offshore Lifting Fixture Proof-Test Load Sharing</h2>
+          <div class="project-grid">
+            <div class="project-block">
+              <div class="block-label">Business problem</div>
+              <p>During a lifting-fixture proof test, measured reactions showed that the slings were not sharing load evenly. Total load alone could hide the imbalance at individual pick points.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Approach</div>
+              <p>Investigated how rigging geometry affected the measured reactions. Updated the model to account for differences in sling length. Compared the revised reaction predictions with load-cell readings at each pick point.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Tools used</div>
+              <p>Proof-test planning, load cells, reaction calculations, model update based on rigging geometry.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Outcome</div>
+              <p>Load-cell readings confirmed the revised distribution. The comparison used the reaction at each pick point, which is the value that shows whether a sling is overloaded.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Lifting fixtures</span>
+            <span class="tag">Proof test</span>
+            <span class="tag">Load cells</span>
+            <span class="tag">Model–test comparison</span>
+            <span class="tag">Practical feasibility</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="project-card">
+        <img src="assets/fixture-schematic.svg" alt="Conceptual aerospace hardware mounted in a test fixture">
+        <div class="project-body">
+          <div class="eyebrow">Aerospace vibration testing</div>
+          <h2>Aerospace Vibration Model–Test Correlation</h2>
+          <div class="project-grid">
+            <div class="project-block">
+              <div class="block-label">Business problem</div>
+              <p>Measured natural frequencies differed from model predictions. Using the original comparison would have mixed the behavior of the test setup with the behavior of the hardware.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Approach</div>
+              <p>Planned the vibration test, selected sensor locations, and compared measured strains and natural frequencies with model predictions. Traced the discrepancy to flexibility in the fixture holding the hardware, then included the fixture in the model and compared the predictions with the test results again.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Tools used</div>
+              <p>Vibration test planning, strain and frequency measurement, structural model update, fixture design judgment.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Outcome</div>
+              <p>The model–test gap fell from 16% to 4%. That comparison made it possible to separate test-setup behavior from hardware behavior.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Aerospace engineering</span>
+            <span class="tag">Vibration testing</span>
+            <span class="tag">Test fixtures</span>
+            <span class="tag">Root cause analysis</span>
+            <span class="tag">Model correlation</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="project-card">
+        <img src="assets/guard-schematic.svg" alt="Conceptual split guard around a pump coupling">
+        <div class="project-body">
+          <div class="eyebrow">Process equipment and manufacturing</div>
+          <h2>Pump Coupling Guard Redesign for Inspection Access</h2>
+          <div class="project-grid">
+            <div class="project-block">
+              <div class="block-label">Business problem</div>
+              <p>Technicians had to remove adjacent piping to inspect a pump coupling. The inspection path was slow, and the original guard did not support the way the equipment was actually maintained.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Approach</div>
+              <p>Redesigned the split guard so the coupling could be reached with the piping left in place. On a separate pump skid, traced recurring cracks to vibration at operating speed, worked with the fabrication shop to revise the supports, and verified the change in a field test.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Tools used</div>
+              <p>Mechanical design, machining and assembly judgment, fabrication follow-up, field verification.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Outcome</div>
+              <p>Coupling inspection time fell from 90 minutes to 35 minutes. The skid support revision was verified in the field after the crack source was identified.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Design for manufacturing</span>
+            <span class="tag">Maintainability</span>
+            <span class="tag">Machining and assembly</span>
+            <span class="tag">Vibration</span>
+            <span class="tag">Field test</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="project-card">
+        <div class="project-body">
+          <div class="eyebrow">Technical evaluation</div>
+          <h2>Mechanical Engineering Evaluation Test Cases</h2>
+          <div class="method-grid">
+            <article class="method-card"><div class="step">01 · Problem setup</div><p>Drawings, materials, loads, and the expected engineering decision.</p></article>
+            <article class="method-card"><div class="step">02 · Reference path</div><p>Independent calculation, model assumptions, and scoring criteria.</p></article>
+            <article class="method-card"><div class="step">03 · Accuracy check</div><p>Units, missing loads, supports, joints, and manufacturing limits.</p></article>
+            <article class="method-card"><div class="step">04 · Written finding</div><p>State the error, the corrected conclusion, and why it matters.</p></article>
+          </div>
+          <div class="project-grid">
+            <div class="project-block">
+              <div class="block-label">Business problem</div>
+              <p>Engineering answers can look complete while containing unit errors, omitted loads, or support conditions that would not survive a real design or test review. Those errors change the conclusion even when the arithmetic appears tidy.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Approach</div>
+              <p>Wrote engineering problems from equipment drawings, material data, and test results. Prepared a reference calculation and scoring criteria for each problem. Reviewed generated solutions for unit errors, missing loads, and unrealistic supports, then explained how each error changes the engineering conclusion.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Tools used</div>
+              <p>Drawings, material data, test results, reference calculations, scoring criteria, structured written feedback.</p>
+            </div>
+            <div class="project-block">
+              <div class="block-label">Outcome</div>
+              <p>Built a set of 40 test cases covering beam deflection, joint loading, fatigue, and vibration, and used the results to identify recurring errors across model versions.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Expert task writing</span>
+            <span class="tag">Technical accuracy</span>
+            <span class="tag">Practical feasibility</span>
+            <span class="tag">Written communication</span>
+            <span class="tag">Independent review</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Bolaji Ajimotokan</strong><br>
+        <small>Houston, Texas · <a href="mailto:ajimotokanbolaji986@gmail.com">ajimotokanbolaji986@gmail.com</a></small>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="kpiTitle kpiDesc">
+  <title id="kpiTitle">Reported engineering outcomes</title>
+  <desc id="kpiDesc">Bar chart comparing baseline and improved values for frame weight, frequency gap, review cycle, inspection time, and machining time.</desc>
+  <rect width="720" height="420" rx="20" fill="#FFFFFF"/>
+  <text x="28" y="40" fill="#0B1F3A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Reported outcomes</text>
+  <text x="28" y="64" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13">Values taken from project results. Lower is better except where noted.</text>
+
+  <rect x="28" y="86" width="14" height="14" rx="3" fill="#93C5FD"/>
+  <text x="50" y="98" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="12">Before</text>
+  <rect x="108" y="86" width="14" height="14" rx="3" fill="#1D4ED8"/>
+  <text x="130" y="98" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="12">After</text>
+
+  <line x1="180" y1="130" x2="180" y2="350" stroke="#E2E8F0"/>
+  <line x1="180" y1="350" x2="680" y2="350" stroke="#E2E8F0"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="168" fill="#334155" font-size="13">Frame weight</text>
+    <rect x="190" y="148" width="250" height="16" rx="8" fill="#93C5FD"/>
+    <rect x="190" y="170" width="220" height="16" rx="8" fill="#1D4ED8"/>
+    <text x="448" y="162" fill="#64748B" font-size="12">100</text>
+    <text x="418" y="184" fill="#1D4ED8" font-size="12">88</text>
+
+    <text x="28" y="222" fill="#334155" font-size="13">Frequency gap</text>
+    <rect x="190" y="202" width="160" height="16" rx="8" fill="#93C5FD"/>
+    <rect x="190" y="224" width="40" height="16" rx="8" fill="#1D4ED8"/>
+    <text x="358" y="216" fill="#64748B" font-size="12">16%</text>
+    <text x="238" y="238" fill="#1D4ED8" font-size="12">4%</text>
+
+    <text x="28" y="276" fill="#334155" font-size="13">Review cycle</text>
+    <rect x="190" y="256" width="180" height="16" rx="8" fill="#93C5FD"/>
+    <rect x="190" y="278" width="135" height="16" rx="8" fill="#1D4ED8"/>
+    <text x="378" y="270" fill="#64748B" font-size="12">12 days</text>
+    <text x="333" y="292" fill="#1D4ED8" font-size="12">9 days</text>
+
+    <text x="28" y="330" fill="#334155" font-size="13">Inspection time</text>
+    <rect x="190" y="310" width="270" height="16" rx="8" fill="#93C5FD"/>
+    <rect x="190" y="332" width="105" height="16" rx="8" fill="#1D4ED8"/>
+    <text x="468" y="324" fill="#64748B" font-size="12">90 min</text>
+    <text x="303" y="346" fill="#1D4ED8" font-size="12">35 min</text>
+  </g>
+  <text x="28" y="392" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Machining time on a bearing-housing family also fell 15% after bore and setup changes.</text>
+</svg>

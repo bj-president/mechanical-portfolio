@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="fixTitle fixDesc">
+  <title id="fixTitle">Aerospace test fixture concept</title>
+  <desc id="fixDesc">Conceptual hardware mounted in a test fixture. No instrumentation layout is shown.</desc>
+  <rect width="640" height="360" rx="18" fill="#F4F7FB"/>
+  <text x="24" y="34" fill="#1D4ED8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">AEROSPACE  /  VIBRATION FIXTURE</text>
+  <rect x="80" y="250" width="480" height="28" rx="6" fill="#0B1F3A"/>
+  <rect x="140" y="150" width="28" height="100" rx="4" fill="#1D4ED8"/>
+  <rect x="472" y="150" width="28" height="100" rx="4" fill="#1D4ED8"/>
+  <rect x="168" y="128" width="304" height="22" rx="4" fill="#2563EB"/>
+  <rect x="220" y="86" width="200" height="42" rx="8" fill="#0B1F3A"/>
+  <circle cx="250" cy="107" r="8" fill="#93C5FD"/>
+  <circle cx="390" cy="107" r="8" fill="#93C5FD"/>
+  <path d="M168 214h304" stroke="#93C5FD" stroke-width="4"/>
+  <text x="24" y="334" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12">Concept illustration. Fixture flexibility can change measured frequencies.</text>
+</svg>
